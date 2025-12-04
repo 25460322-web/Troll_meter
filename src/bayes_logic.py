@@ -52,4 +52,4 @@ class TrollBrain:
             with open(self.data_path, 'r') as f:
                 datos = json.load(f)
                 self.vocab_toxico = datos.get("toxico", {})
-                self.vocab_pro = datos.grt("pro", {})
+                self.vocab_pro = datos.get("pro", {})
